@@ -1,0 +1,47 @@
+FROM apache/airflow:2.9.0-python3.11
+
+USER root
+
+# ─────────────────────────────────────────────────────────────
+# 1. Cài công cụ hệ thống
+# ─────────────────────────────────────────────────────────────
+RUN apt-get update && apt-get install -y \
+    git \
+    curl \
+    gnupg \
+    apt-transport-https \
+    ca-certificates \
+    unixodbc \
+    unixodbc-dev \
+    gcc \
+    g++ \
+    && rm -rf /var/lib/apt/lists/*
+
+# ─────────────────────────────────────────────────────────────
+# 2. Thêm repo Microsoft cho Debian 12 (Bookworm)
+# ─────────────────────────────────────────────────────────────
+RUN curl -fsSL https://packages.microsoft.com/keys/microsoft.asc \
+    | gpg --dearmor -o /usr/share/keyrings/microsoft-prod.gpg
+
+RUN echo "deb [arch=amd64 signed-by=/usr/share/keyrings/microsoft-prod.gpg] https://packages.microsoft.com/debian/12/prod bookworm main" \
+    > /etc/apt/sources.list.d/mssql-release.list
+
+# ─────────────────────────────────────────────────────────────
+# 3. Cài ODBC Driver 18 + sqlcmd
+# ─────────────────────────────────────────────────────────────
+RUN apt-get update && ACCEPT_EULA=Y apt-get install -y \
+    msodbcsql18 \
+    mssql-tools18 \
+    && rm -rf /var/lib/apt/lists/*
+
+USER airflow
+
+# ─────────────────────────────────────────────────────────────
+# 4. Cài thư viện Python cho Airflow
+# ─────────────────────────────────────────────────────────────
+RUN pip install --no-cache-dir \
+    apache-airflow-providers-microsoft-mssql==3.5.0 \
+    pandas \
+    pyarrow \
+    pyodbc \
+    pymssql

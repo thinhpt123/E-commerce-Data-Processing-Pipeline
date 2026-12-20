@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price
+1,Wireless Mouse,Accessories,25.5
+2,Mechanical Keyboard,Accessories,89.9
+3,USB-C Hub,Accessories,39.0
+4,Laptop Stand,Accessories,45.0
+5,Gaming Headset,Gaming,75.0
+6,Gaming Mouse,Gaming,55.0
+7,Gaming Keyboard,Gaming,110.0
+8,Webcam HD,Electronics,65.0
+9,Bluetooth Speaker,Electronics,80.0
+10,Power Bank,Electronics,35.0
+11,Monitor 24 inch,Monitor,159.0
+12,Monitor 27 inch,Monitor,249.0
+13,SSD 1TB,Storage,95.0
+14,External HDD 2TB,Storage,85.0
+15,USB Flash Drive 64GB,Storage,15.0
+16,Laptop Backpack,Accessories,50.0
+17,Phone Stand,Accessories,18.0
+18,Smart Watch,Wearable,135.0
+19,Wireless Earbuds,Wearable,99.0
+20,Tablet 10 inch,Tablet,220.0

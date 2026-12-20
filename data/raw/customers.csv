@@ -1,0 +1,101 @@
+customer_id,customer_name,city,email,signup_date
+1,Tran An,Da Nang,customer1@example.com,2025-05-06
+2,Pham Huy,Ho Chi Minh,customer2@example.com,2025-12-13
+3,Do Cuong,Hai Phong,customer3@example.com,2025-08-05
+4,Nguyen An,Ho Chi Minh,customer4@example.com,2025-04-22
+5,Pham Tuan,Hai Phong,customer5@example.com,2025-01-14
+6,Do Lan,Hai Phong,customer6@example.com,2025-08-03
+7,Pham Thao,Hai Phong,customer7@example.com,2025-05-23
+8,Nguyen Khanh,Can Tho,customer8@example.com,2025-06-24
+9,Vo Huy,Hanoi,customer9@example.com,2025-06-22
+10,Tran Cuong,Can Tho,customer10@example.com,2025-02-19
+11,Huynh Phuong,Hai Phong,customer11@example.com,2025-05-16
+12,Nguyen Thao,Hai Phong,customer12@example.com,2025-03-05
+13,Dang Cuong,Hai Phong,customer13@example.com,2025-05-31
+14,Hoang Phuong,Hai Phong,customer14@example.com,2025-04-09
+15,Tran Binh,Hanoi,customer15@example.com,2025-05-29
+16,Tran Linh,Ho Chi Minh,customer16@example.com,2025-07-14
+17,Vo Thao,Da Nang,customer17@example.com,2025-03-25
+18,Huynh Phuong,Hanoi,customer18@example.com,2025-12-10
+19,Vo Cuong,Hai Phong,customer19@example.com,2025-11-22
+20,Le Vy,Hanoi,customer20@example.com,2025-03-25
+21,Bui Quang,Da Nang,customer21@example.com,2025-11-24
+22,Do Linh,Da Nang,customer22@example.com,2025-01-29
+23,Pham Binh,Da Nang,customer23@example.com,2025-07-25
+24,Vo Cuong,Hanoi,customer24@example.com,2025-10-18
+25,Huynh Lan,Can Tho,customer25@example.com,2025-07-22
+26,Bui Huy,Da Nang,customer26@example.com,2025-03-13
+27,Pham Vy,Hai Phong,customer27@example.com,2025-05-15
+28,Hoang Son,Hai Phong,customer28@example.com,2025-07-24
+29,Huynh Linh,Hanoi,customer29@example.com,2025-09-18
+30,Bui Cuong,Ho Chi Minh,customer30@example.com,2025-02-26
+31,Le Khanh,Can Tho,customer31@example.com,2025-11-02
+32,Tran Quang,Can Tho,customer32@example.com,2025-11-02
+33,Bui Tuan,Da Nang,customer33@example.com,2025-10-11
+34,Nguyen Duy,Hai Phong,customer34@example.com,2025-05-17
+35,Huynh Duy,Da Nang,customer35@example.com,2025-08-11
+36,Le Thao,Ho Chi Minh,customer36@example.com,2025-05-15
+37,Do Khanh,Hai Phong,customer37@example.com,2025-02-24
+38,Vo Tuan,Hai Phong,customer38@example.com,2025-04-12
+39,Le Phuong,Hanoi,customer39@example.com,2025-10-04
+40,Do An,Hai Phong,customer40@example.com,2025-06-15
+41,Bui An,Ho Chi Minh,customer41@example.com,2025-07-05
+42,Vo Linh,Ho Chi Minh,customer42@example.com,2025-05-04
+43,Hoang Cuong,Ho Chi Minh,customer43@example.com,2025-09-06
+44,Tran Vy,Hanoi,customer44@example.com,2025-03-07
+45,Bui Vy,Hanoi,customer45@example.com,2025-05-16
+46,Do Long,Can Tho,customer46@example.com,2025-04-19
+47,Do Lan,Da Nang,customer47@example.com,2025-07-24
+48,Huynh Thao,Hai Phong,customer48@example.com,2025-08-20
+49,Tran Linh,Hanoi,customer49@example.com,2025-02-02
+50,Huynh An,Hai Phong,customer50@example.com,2025-10-11
+51,Pham Yen,Hanoi,customer51@example.com,2025-01-04
+52,Tran Binh,Hanoi,customer52@example.com,2025-02-04
+53,Nguyen Ngoc,Ho Chi Minh,customer53@example.com,2025-09-21
+54,Pham Minh,Can Tho,customer54@example.com,2025-04-20
+55,Do Huy,Hai Phong,customer55@example.com,2025-10-23
+56,Bui Linh,Can Tho,customer56@example.com,2025-07-28
+57,Pham Duy,Ho Chi Minh,customer57@example.com,2025-12-04
+58,Dang Phuong,Can Tho,customer58@example.com,2025-07-30
+59,Bui Binh,Ho Chi Minh,customer59@example.com,2025-02-01
+60,Dang Ngoc,Ho Chi Minh,customer60@example.com,2025-05-08
+61,Pham Lan,Hai Phong,customer61@example.com,2025-08-18
+62,Le Son,Hanoi,customer62@example.com,2025-05-23
+63,Bui Linh,Ho Chi Minh,customer63@example.com,2025-08-15
+64,Do Duy,Ho Chi Minh,customer64@example.com,2025-11-30
+65,Do An,Ho Chi Minh,customer65@example.com,2025-05-02
+66,Le Son,Can Tho,customer66@example.com,2025-09-04
+67,Pham Quang,Ho Chi Minh,customer67@example.com,2025-03-26
+68,Dang An,Can Tho,customer68@example.com,2025-05-16
+69,Bui Nam,Can Tho,customer69@example.com,2025-12-23
+70,Do Trang,Hanoi,customer70@example.com,2025-04-08
+71,Vo Lan,Ho Chi Minh,customer71@example.com,2025-10-24
+72,Do Binh,Da Nang,customer72@example.com,2025-01-30
+73,Nguyen Yen,Can Tho,customer73@example.com,2025-09-15
+74,Do Khanh,Ho Chi Minh,customer74@example.com,2025-09-18
+75,Tran Khanh,Ho Chi Minh,customer75@example.com,2025-11-01
+76,Tran Linh,Can Tho,customer76@example.com,2025-03-03
+77,Hoang Linh,Hai Phong,customer77@example.com,2025-11-01
+78,Nguyen Long,Ho Chi Minh,customer78@example.com,2025-08-03
+79,Hoang Yen,Hai Phong,customer79@example.com,2025-06-11
+80,Vo Lan,Da Nang,customer80@example.com,2025-05-03
+81,Vo Quang,Hanoi,customer81@example.com,2025-12-10
+82,Vo Thao,Da Nang,customer82@example.com,2025-02-07
+83,Nguyen Thao,Hai Phong,customer83@example.com,2025-10-16
+84,Tran Cuong,Hai Phong,customer84@example.com,2025-04-20
+85,Do Minh,Hanoi,customer85@example.com,2025-06-28
+86,Tran Linh,Da Nang,customer86@example.com,2025-05-26
+87,Le Thao,Hai Phong,customer87@example.com,2025-12-27
+88,Vo Long,Hai Phong,customer88@example.com,2025-01-05
+89,Do Nam,Ho Chi Minh,customer89@example.com,2025-03-10
+90,Vo Duy,Ho Chi Minh,customer90@example.com,2025-10-11
+91,Le Minh,Da Nang,customer91@example.com,2025-11-06
+92,Pham Ngoc,Hanoi,customer92@example.com,2025-12-18
+93,Vo Tuan,Can Tho,customer93@example.com,2025-05-09
+94,Nguyen Cuong,Can Tho,customer94@example.com,2025-05-22
+95,Nguyen An,Da Nang,customer95@example.com,2025-03-08
+96,Vo Khanh,Can Tho,customer96@example.com,2025-10-10
+97,Dang Vy,Ho Chi Minh,customer97@example.com,2025-02-27
+98,Tran Huy,Hai Phong,customer98@example.com,2025-01-19
+99,Huynh Yen,Hai Phong,customer99@example.com,2025-03-17
+100,Dang Huy,Ho Chi Minh,customer100@example.com,2025-06-07
